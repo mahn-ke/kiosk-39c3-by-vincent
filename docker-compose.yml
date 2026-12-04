@@ -3,7 +3,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/mahn-ke/kiosk-39c3-by-vincent:latest@sha256:36983f92087cbbce0b4959d9e9e24821d6906e23d47d31d275845f279b4f94d8
+    image: ghcr.io/mahn-ke/kiosk-39c3-by-vincent:latest@sha256:b243ab3df56ad6b2ba8e3c2bce224606f3ba05a88cfb64300db3eec71b91e7bf
     restart: on-failure:5
     environment:
       - PORT=3011
